@@ -2,6 +2,8 @@ Too busy building stuffs with AI, no time to text in dating apps and messaging a
 
 it should consists of a frontend and a backend component. The backend would be a python process running droidrun and pydanticai and exposing a fastapi server, backend by a sqlite database, with some specific modifications to droidrun to emulate human behavior (droidrun seems to be more for testing than bots). it should also consists of a frontend written in vite as a pwa, shadcnui, zustand. both the frontend and the backend would be designed to run on localhost as a web server, and user can control the system through the browser.
 
+actually , for the backend component, research the possibilities of rewriting it in golang/rust by taking references to the droidrun codebase, since it would be much easier to package a rust/golang server binary than a python server code.
+
 for the llm, defaults to openai gpt-5.3-codex running openai oauth through chatgpt subscription to reduce cost and allow users to reuse their subscriptions. using other models would not be on the roadmap for now since none of the others support third party app accessing through  a subscription.
 
 for safeguards, there should be programmatic allowlist that allow to user specify what apps can the agent work on. the agent would be blocked from interacting with the device when the device is running an app that is not allowed. by default, it will only read the messages and profiles and will not send messages on the user's behalf, instead it should consist of a message respond queue that suggest 2-3 response to each conversation, and wait for the user's approval or modification before sending such message. a yolo mode should also be available if the user wants the bot to respond to messages automatically.
@@ -14,6 +16,7 @@ The system should also maintain a markdown based memory system. for each human w
 
 note that all memories in this directory are just text files and the user may edit it in the ui.
 
+```
 {memory_root_dir}
 |_ {meaningful slug of the person, use me for the user themselves, slug like henry-1234, candy-5567 for the person we are talking with, the slug is fixed for each human, we must never rename it ever it turns out that the person's identity like username changed. things like social apps usernames or the person's real name are good source for this slug. in the libsql database, each conversation and posts need to be associated with this slug, so it must not be changed. a mapping between username/name and this slug shall be maintained in the database as well}
   |_ medias/ , consist of photos extracted from conversations and posts from such human, database messages and posts as well as markdown memories should refer to this if they need a media reference, filenames of such media should consist of a slug of {date}-{time}-{short-description}. medias here must only be added or read by the agents, they should not be able to delete it (accidentally).
@@ -24,3 +27,6 @@ note that all memories in this directory are just text files and the user may ed
   |_ preferences.md, preference of such person, what they like and don't like, things they specifically hate.
   |_ communication_style.md, communication style of such person, important for `me` in order to maintain a stable communication style.
   |_ specific_communication_style.md, communication style that only applied when talking to such person, does not exist for `me`.
+```
+
+for backup of the memory system, the agent is designed to only have tools to add rows to the database and read the database. the sql query for adding messages/posts/other stuffs is fixed, so agent cannot accidentally delete things. the sql query for read operations can be dynamic so the agent can issue query whatever they see fit, but it runs inside a read transaction to avoid accidental edit to the database. for the markdown system , the whole memory dir should be treated as a git repo in which the user can choose to manually rollback the history in case there are agent fuckups. the text file edit/read tool of the agent would be limited to the text files only, medias are designed to be not deleteable by the agent and ignored by git, agent can only add them.
