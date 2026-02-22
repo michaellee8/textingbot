@@ -34,14 +34,13 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. JWT auth flow works: temp token URL generated, exchanged for access + refresh tokens, subsequent requests authenticated
   4. Per-person markdown memory directories can be created with the correct 7-file structure and are tracked by a git repository
   5. A test LLM call with the designed stable prompt prefix returns `cached_tokens > 0` on the second invocation, confirming prompt caching works
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 01-01: Database schema and libSQL connection layer
-- [ ] 01-02: FastAPI skeleton with JWT auth middleware
-- [ ] 01-03: Markdown memory filesystem and git initialization
-- [ ] 01-04: Prompt caching architecture design and validation
-- [ ] 01-05: Person slug system and username mapping
+- [ ] 01-01-PLAN.md -- Python project setup, libSQL database schema, connection layer, and fixed query system
+- [ ] 01-02-PLAN.md -- FastAPI skeleton with health endpoint and JWT auth temp token exchange
+- [ ] 01-03-PLAN.md -- Markdown memory filesystem with git tracking and person slug service
+- [ ] 01-04-PLAN.md -- Prompt caching architecture design document and validation test
 
 ### Phase 2: Device Control Agent
 **Goal**: The device control agent can connect to an Android phone, read messages from allowed apps, and store extracted data in the database
@@ -204,7 +203,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/5 | Not started | - |
+| 1. Foundation | 0/4 | Planned | - |
 | 2. Device Control Agent | 0/7 | Not started | - |
 | 3. Texting Agent | 0/5 | Not started | - |
 | 4. End-to-End Loop | 0/5 | Not started | - |
