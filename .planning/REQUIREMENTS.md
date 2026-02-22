@@ -25,11 +25,11 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **MEMO-01**: libSQL vector-enabled database stores all messages and posts with person slug association
 - [ ] **MEMO-02**: Full-text search (FTS5) on message and post content for conversation context retrieval
 - [ ] **MEMO-03**: Embedding-based vector search on message content using libSQL F32_BLOB and vector_top_k
-- [ ] **MEMO-04**: Per-person markdown dossier directory with fixed slug (never renamed): important_facts.md, short_term_facts.md, important_dates.md, personality.md, preferences.md, communication_style.md, specific_communication_style.md
-- [ ] **MEMO-05**: User's own memory directory (`me/`) with communication_style.md, personality.md, preferences.md (no specific_communication_style.md)
-- [ ] **MEMO-06**: Media stored in `{person_slug}/medias/` with `{date}-{time}-{short-description}` naming; append-only, agent cannot delete
+- [x] **MEMO-04**: Per-person markdown dossier directory with fixed slug (never renamed): important_facts.md, short_term_facts.md, important_dates.md, personality.md, preferences.md, communication_style.md, specific_communication_style.md
+- [x] **MEMO-05**: User's own memory directory (`me/`) with communication_style.md, personality.md, preferences.md (no specific_communication_style.md)
+- [x] **MEMO-06**: Media stored in `{person_slug}/medias/` with `{date}-{time}-{short-description}` naming; append-only, agent cannot delete
 - [x] **MEMO-07**: Username/display name to person slug mapping maintained in database; slug is immutable even if person changes username
-- [ ] **MEMO-08**: Markdown memory directory is a git repo; agent has limited git tools (stage + commit only, no destructive operations)
+- [x] **MEMO-08**: Markdown memory directory is a git repo; agent has limited git tools (stage + commit only, no destructive operations)
 - [x] **MEMO-09**: Agent DB writes use fixed INSERT queries (append-only); read operations use dynamic queries inside read transactions
 - [ ] **MEMO-10**: short_term_facts.md is summarized and truncated regularly to limit context window usage
 - [ ] **MEMO-11**: Database messages and markdown memories can reference media files by filename
@@ -146,11 +146,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | MEMO-01 | Phase 1 | Complete |
 | MEMO-02 | Phase 6 | Pending |
 | MEMO-03 | Phase 6 | Pending |
-| MEMO-04 | Phase 1 | Pending |
-| MEMO-05 | Phase 1 | Pending |
-| MEMO-06 | Phase 1 | Pending |
+| MEMO-04 | Phase 1 | Complete |
+| MEMO-05 | Phase 1 | Complete |
+| MEMO-06 | Phase 1 | Complete |
 | MEMO-07 | Phase 1 | Complete |
-| MEMO-08 | Phase 1 | Pending |
+| MEMO-08 | Phase 1 | Complete |
 | MEMO-09 | Phase 1 | Complete |
 | MEMO-10 | Phase 6 | Pending |
 | MEMO-11 | Phase 6 | Pending |
