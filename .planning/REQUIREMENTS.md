@@ -133,13 +133,74 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (populated during roadmap creation) | | |
+| DEVC-01 | Phase 2 | Pending |
+| DEVC-02 | Phase 2 | Pending |
+| DEVC-03 | Phase 4 | Pending |
+| DEVC-04 | Phase 2 | Pending |
+| DEVC-05 | Phase 2 | Pending |
+| DEVC-06 | Phase 2 | Pending |
+| DEVC-07 | Phase 2 | Pending |
+| DEVC-08 | Phase 2 | Pending |
+| DEVC-09 | Phase 2 | Pending |
+| DEVC-10 | Phase 2 | Pending |
+| MEMO-01 | Phase 1 | Pending |
+| MEMO-02 | Phase 6 | Pending |
+| MEMO-03 | Phase 6 | Pending |
+| MEMO-04 | Phase 1 | Pending |
+| MEMO-05 | Phase 1 | Pending |
+| MEMO-06 | Phase 1 | Pending |
+| MEMO-07 | Phase 1 | Pending |
+| MEMO-08 | Phase 1 | Pending |
+| MEMO-09 | Phase 1 | Pending |
+| MEMO-10 | Phase 6 | Pending |
+| MEMO-11 | Phase 6 | Pending |
+| TEXT-01 | Phase 3 | Pending |
+| TEXT-02 | Phase 3 | Pending |
+| TEXT-03 | Phase 3 | Pending |
+| TEXT-04 | Phase 3 | Pending |
+| TEXT-05 | Phase 6 | Pending |
+| TEXT-06 | Phase 7 | Pending |
+| TEXT-07 | Phase 3 | Pending |
+| TEXT-08 | Phase 7 | Pending |
+| TEXT-09 | Phase 1 | Pending |
+| TEXT-10 | Phase 3 | Pending |
+| TEXT-11 | Phase 3 | Pending |
+| AUTH-01 | Phase 5 | Pending |
+| AUTH-02 | Phase 5 | Pending |
+| AUTH-03 | Phase 5 | Pending |
+| AUTH-04 | Phase 5 | Pending |
+| SAFE-01 | Phase 4 | Pending |
+| SAFE-02 | Phase 4 | Pending |
+| SAFE-03 | Phase 8 | Pending |
+| SAFE-04 | Phase 8 | Pending |
+| SAFE-05 | Phase 8 | Pending |
+| SAFE-06 | Phase 8 | Pending |
+| FRNT-01 | Phase 5 | Pending |
+| FRNT-02 | Phase 5 | Pending |
+| FRNT-03 | Phase 5 | Pending |
+| FRNT-04 | Phase 6 | Pending |
+| FRNT-05 | Phase 6 | Pending |
+| FRNT-06 | Phase 7 | Pending |
+| FRNT-07 | Phase 5 | Pending |
+| FRNT-08 | Phase 5 | Pending |
+| BACK-01 | Phase 1 | Pending |
+| BACK-02 | Phase 1 | Pending |
+| BACK-03 | Phase 4 | Pending |
+| BACK-04 | Phase 4 | Pending |
+| BACK-05 | Phase 1 | Pending |
+| DESK-01 | Phase 9 | Pending |
+| DESK-02 | Phase 9 | Pending |
+| DESK-03 | Phase 9 | Pending |
+| DESK-04 | Phase 9 | Pending |
+| DESK-05 | Phase 9 | Pending |
+| DESK-06 | Phase 9 | Pending |
+| DESK-07 | Phase 9 | Pending |
 
 **Coverage:**
-- v1 requirements: 53 total
-- Mapped to phases: 0
-- Unmapped: 53
+- v1 requirements: 62 total
+- Mapped to phases: 62
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-02-22*
-*Last updated: 2026-02-22 after initial definition*
+*Last updated: 2026-02-22 after roadmap creation*
