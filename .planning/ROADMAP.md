@@ -52,16 +52,14 @@ Plans:
   3. App allowlist prevents the agent from interacting with any app not on the allowed list
   4. ADB connection drop is detected within 30 seconds and automatic reconnection succeeds without user intervention
   5. Extracted media files appear in the correct per-person media directory with proper naming convention
-**Plans**: TBD
+**Plans**: 5 plans
 
 Plans:
-- [ ] 02-01: droidrun integration and ADB connection management
-- [ ] 02-02: Message extraction pipeline with deduplication
-- [ ] 02-03: App allowlist enforcement
-- [ ] 02-04: ADB health monitor with automatic reconnection
-- [ ] 02-05: App Cards for initial target apps (Tinder, WhatsApp)
-- [ ] 02-06: Post/profile extraction and media extraction
-- [ ] 02-07: StealthDriver integration for human-like behavior
+- [ ] 02-01-PLAN.md -- DroidRun setup, schema migration, Pydantic extraction models, allowlist module, stealth wrapper, DroidRun config factory
+- [ ] 02-02-PLAN.md -- App Cards for all 7 target apps (Instagram, Tinder, Bumble, Hinge, WhatsApp, Facebook Messenger, Telegram) with card loading module
+- [ ] 02-03-PLAN.md -- DeviceAgent wrapper, message extraction pipeline with deduplication, custom DB tools, agent timestamp updates
+- [ ] 02-04-PLAN.md -- Profile extraction (dating + messaging + Instagram), media extraction with LLM vision descriptions, post/story extraction
+- [ ] 02-05-PLAN.md -- Persistent polling orchestrator with randomized app cycling, ADB health monitor with auto-reconnection, activity logging
 
 ### Phase 3: Texting Agent
 **Goal**: The texting agent reads conversation history and person memories, then produces 2-3 contextually aware draft responses per conversation
@@ -204,7 +202,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 0/4 | Complete    | 2026-02-22 |
-| 2. Device Control Agent | 0/7 | Not started | - |
+| 2. Device Control Agent | 0/5 | Not started | - |
 | 3. Texting Agent | 0/5 | Not started | - |
 | 4. End-to-End Loop | 0/5 | Not started | - |
 | 5. LLM Auth and Frontend Shell | 0/6 | Not started | - |
