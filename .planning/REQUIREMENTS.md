@@ -44,7 +44,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **TEXT-06**: Communication style matching: agent reads `me/communication_style.md` and `{person}/specific_communication_style.md` to sound like the user
 - [ ] **TEXT-07**: Texting agent updates per-person markdown memories (important_facts, short_term_facts, etc.) based on new conversation content
 - [ ] **TEXT-08**: Context compaction via OpenAI /response/compact when thread approaches context limit; memory markdown files re-read after compaction
-- [ ] **TEXT-09**: Prompt caching architecture: stable prompt prefix (system instruction, user style, person dossier, tools) with dynamic suffix (recent messages, task)
+- [x] **TEXT-09**: Prompt caching architecture: stable prompt prefix (system instruction, user style, person dossier, tools) with dynamic suffix (recent messages, task)
 - [ ] **TEXT-10**: Texting agent does NOT have tools to add messages/posts/media to DB — only device control agent has those
 - [ ] **TEXT-11**: Texting agent's last active timestamp stored in DB; all new DB items after timestamp are fed to the agent thread
 
@@ -162,7 +162,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | TEXT-06 | Phase 7 | Pending |
 | TEXT-07 | Phase 3 | Pending |
 | TEXT-08 | Phase 7 | Pending |
-| TEXT-09 | Phase 1 | Pending |
+| TEXT-09 | Phase 1 | Complete |
 | TEXT-10 | Phase 3 | Pending |
 | TEXT-11 | Phase 3 | Pending |
 | AUTH-01 | Phase 5 | Pending |
