@@ -17,6 +17,12 @@ class TempTokenRequest(BaseModel):
     pass
 
 
+class RefreshTokenRequest(BaseModel):
+    """Request body for token refresh."""
+
+    refresh_token: str
+
+
 class TempTokenResponse(BaseModel):
     """Response containing a temporary auth token and exchange URL."""
 

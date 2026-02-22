@@ -4,7 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 
 from textingbot.api.deps import get_current_user, get_db
 from textingbot.config import settings
-from textingbot.models.auth import TempTokenResponse, TokenResponse
+from textingbot.models.auth import RefreshTokenRequest, TempTokenResponse, TokenResponse
 from textingbot.services.auth_service import (
     create_jwt,
     create_temp_token,
@@ -51,14 +51,14 @@ async def exchange_token(token: str, db=Depends(get_db)):
 
 
 @router.post("/refresh", response_model=TokenResponse)
-async def refresh_token(refresh_token: str):
+async def refresh_token(body: RefreshTokenRequest):
     """Exchange a valid refresh token for a new access token.
 
     Args:
-        refresh_token: The refresh token JWT string (in request body).
+        body: Request body containing the refresh_token JWT string.
     """
     try:
-        payload = verify_jwt(refresh_token)
+        payload = verify_jwt(body.refresh_token)
         if payload.get("type") != "refresh":
             raise ValueError("Not a refresh token")
 
@@ -67,7 +67,7 @@ async def refresh_token(refresh_token: str):
 
         return TokenResponse(
             access_token=new_access_token,
-            refresh_token=refresh_token,
+            refresh_token=body.refresh_token,
             token_type="bearer",
         )
     except (ValueError, KeyError) as e:
