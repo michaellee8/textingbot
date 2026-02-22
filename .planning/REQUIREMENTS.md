@@ -16,7 +16,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **DEVC-05**: Device control agent extracts media (photos) from conversations and profiles into append-only per-person media directory
 - [ ] **DEVC-06**: Programmatic app allowlist blocks agent from interacting with non-allowed apps; agent is blocked when device runs a disallowed app
 - [ ] **DEVC-07**: StealthDriver enabled for human-like behavior: Bezier curve swipes, word-by-word typing with random delays, randomized tap coordinates within element bounds
-- [ ] **DEVC-08**: App Cards authored for initial target apps: Tinder, Bumble, Hinge, WhatsApp, Instagram, Facebook, iMessage/SMS
+- [ ] **DEVC-08**: App Cards authored for initial target apps: Tinder, Bumble, Hinge, WhatsApp, Instagram, Facebook Messenger, Telegram
 - [ ] **DEVC-09**: ADB health monitoring with automatic reconnection for persistent 24/7 operation (droidrun designed for single-task, needs wrapping)
 - [ ] **DEVC-10**: Device control agent marks new messages as available for texting agent to respond
 
