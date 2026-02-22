@@ -77,8 +77,8 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Backend API
 
-- [ ] **BACK-01**: FastAPI server exposing REST + WebSocket endpoints
-- [ ] **BACK-02**: JWT auth: system tray generates single-use temp token URL (5min expiry), browser exchanges for refresh + auth JWT stored in IndexedDB
+- [x] **BACK-01**: FastAPI server exposing REST + WebSocket endpoints
+- [x] **BACK-02**: JWT auth: system tray generates single-use temp token URL (5min expiry), browser exchanges for refresh + auth JWT stored in IndexedDB
 - [ ] **BACK-03**: Agent orchestrator manages both device control and texting agents as persistent async tasks on FastAPI lifespan
 - [ ] **BACK-04**: WebSocket event hub for real-time frontend updates
 - [x] **BACK-05**: SQLite/libSQL database with schema for messages, posts, media references, person slugs, username mappings, agent timestamps
@@ -183,8 +183,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | FRNT-06 | Phase 7 | Pending |
 | FRNT-07 | Phase 5 | Pending |
 | FRNT-08 | Phase 5 | Pending |
-| BACK-01 | Phase 1 | Pending |
-| BACK-02 | Phase 1 | Pending |
+| BACK-01 | Phase 1 | Complete |
+| BACK-02 | Phase 1 | Complete |
 | BACK-03 | Phase 4 | Pending |
 | BACK-04 | Phase 4 | Pending |
 | BACK-05 | Phase 1 | Complete |
