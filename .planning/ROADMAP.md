@@ -12,7 +12,7 @@ TextingBot delivers an autonomous Android texting bot that reads messages, draft
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Database schema, FastAPI skeleton, JWT auth, markdown memory filesystem, prompt caching design
+- [x] **Phase 1: Foundation** - Database schema, FastAPI skeleton, JWT auth, markdown memory filesystem, prompt caching design (completed 2026-02-22)
 - [ ] **Phase 2: Device Control Agent** - droidrun integration for reading messages, extracting data, ADB health monitoring, app allowlist
 - [ ] **Phase 3: Texting Agent** - Per-person LLM threads, draft generation, memory reading, prompt caching implementation
 - [ ] **Phase 4: End-to-End Loop** - Agent orchestrator, draft approval workflow, message sending, WebSocket real-time updates
@@ -203,7 +203,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/4 | Planned | - |
+| 1. Foundation | 0/4 | Complete    | 2026-02-22 |
 | 2. Device Control Agent | 0/7 | Not started | - |
 | 3. Texting Agent | 0/5 | Not started | - |
 | 4. End-to-End Loop | 0/5 | Not started | - |
