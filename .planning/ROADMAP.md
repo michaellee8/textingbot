@@ -62,23 +62,22 @@ Plans:
 - [ ] 02-05-PLAN.md -- Persistent polling orchestrator with randomized app cycling, ADB health monitor with auto-reconnection, activity logging
 
 ### Phase 3: Texting Agent
-**Goal**: The texting agent reads conversation history and person memories, then produces 2-3 contextually aware draft responses per conversation
+**Goal**: The texting agent reads conversation history and person memories, then produces 4-5 contextually aware draft responses per conversation with memory updates
 **Depends on**: Phase 1, Phase 2
 **Requirements**: TEXT-01, TEXT-02, TEXT-03, TEXT-04, TEXT-07, TEXT-10, TEXT-11
 **Success Criteria** (what must be TRUE):
-  1. Given new messages in the database, the texting agent produces 2-3 draft responses with different tones/angles
+  1. Given new messages in the database, the texting agent produces 4-5 draft responses with different tones/angles (3-4 matching user style + 1 wildcard)
   2. Drafts reflect information from the person's markdown dossier (agent references facts from important_facts.md in its responses)
-  3. When new messages arrive before the user acts on existing drafts, the agent regenerates drafts incorporating the new messages
-  4. The texting agent updates per-person markdown memory files (important_facts, short_term_facts) based on new conversation content
+  3. When new messages arrive before the user acts on existing drafts, the agent regenerates drafts incorporating the new messages (with debounce)
+  4. The texting agent updates per-person markdown memory files (important_facts, short_term_facts) based on new conversation content via function calling tools
   5. The texting agent has no tools to insert messages, posts, or media into the database (write separation enforced)
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 03-01: Per-person LLM thread management with Responses API
-- [ ] 03-02: Draft generation pipeline (2-3 options per conversation)
-- [ ] 03-03: Memory reading integration (dossier files into prompt)
-- [ ] 03-04: Memory writing tools (update markdown files from conversation)
-- [ ] 03-05: Agent timestamp tracking and new message detection
+- [ ] 03-01-PLAN.md -- Pydantic models (DraftBatch, Draft), DB schema migration (draft_batches, drafts_v2), per-person thread manager, config extension
+- [ ] 03-02-PLAN.md -- Memory update tools (dossier read/write), tool handler loop, prompt context extension (media descriptions + posts)
+- [ ] 03-03-PLAN.md -- Draft generation via structured output, draft modification flow, draft API endpoints
+- [ ] 03-04-PLAN.md -- Agent processing loop (two-phase: memory update then draft generation), debounce for regeneration, timestamp tracking
 
 ### Phase 4: End-to-End Loop
 **Goal**: The complete read-draft-approve-send loop works: device agent reads messages, texting agent drafts responses, user approves in the UI, and device agent sends the approved message
@@ -203,7 +202,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9
 |-------|----------------|--------|-----------|
 | 1. Foundation | 0/4 | Complete    | 2026-02-22 |
 | 2. Device Control Agent | 0/5 | Not started | - |
-| 3. Texting Agent | 0/5 | Not started | - |
+| 3. Texting Agent | 0/4 | Not started | - |
 | 4. End-to-End Loop | 0/5 | Not started | - |
 | 5. LLM Auth and Frontend Shell | 0/6 | Not started | - |
 | 6. Memory Depth and Search | 0/6 | Not started | - |
